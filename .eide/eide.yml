@@ -1,0 +1,144 @@
+version: "4.1"
+name: CO2_Sensor_Display
+type: ARM
+deviceName: STM32F103C8
+packDir: .pack/Keil/STM32F1xx_DFP.2.3.0
+srcDirs:
+  - Src
+  - App/Src
+  - Drivers/STM32F1xx_HAL_Driver/Src
+virtualFolder:
+  name: <virtual_root>
+  files:
+    - path: startup_stm32f103xb.s
+  folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: 1e4a9b1d38e22f6ced082f0a7df10357
+targets:
+  Release:
+    cppPreprocessAttrs:
+      defineList:
+        - USE_HAL_DRIVER
+        - STM32F103xB
+        - STM32F10X_MD
+      incList:
+        - .
+        - Inc
+        - App/Inc
+        - Drivers/STM32F1xx_HAL_Driver/Inc
+        - Drivers/STM32F1xx_HAL_Driver/Inc/Legacy
+        - Drivers/CMSIS/Device/ST/STM32F1xx/Include
+        - Drivers/CMSIS/Include
+      libList: []
+    excludeList:
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_can.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cec.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_crc.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac_ex.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_eth.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_hcd.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2s.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_irda.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_iwdg.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_mmc.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_msp_template.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nand.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nor.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pccard.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd_ex.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc_ex.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sd.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_smartcard.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sram.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_timebase_rtc_alarm_template.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_timebase_tim_template.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_usart.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_wwdg.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_adc.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_crc.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dac.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dma.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_exti.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_fsmc.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_gpio.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_i2c.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_pwr.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rcc.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rtc.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_sdmmc.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_spi.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_tim.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usart.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usb.c
+      - Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_utils.c
+    settings:
+      debugger: cortex-debug
+    toolchain: GCC
+    toolchainConfigMap:
+      GCC:
+        archExtensions: ""
+        cpuType: Cortex-M3
+        floatingPointHardware: none
+        options:
+          version: 5
+          afterBuildTasks: []
+          asm-compiler: {}
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            language-c: c11
+            language-cpp: c++11
+            one-elf-section-per-data: true
+            one-elf-section-per-function: true
+            optimization: level-size
+            warnings: all-warnings
+          global:
+            $arch-extensions: ""
+            $float-abi-type: softfp
+            arm-thumb-mode: thumb
+            microcontroller-cpu: cortex-m3
+            microcontroller-float: cortex-m3
+            microcontroller-fpu: cortex-m3
+            not-use-syscalls: true
+            output-debug-info: enable
+            toolPrefix: arm-none-eabi-
+            use-newlib-nano: true
+          linker:
+            $toolName: gcc
+            LIB_FLAGS: -lm
+            output-format: elf
+            remove-unused-input-sections: true
+        scatterFilePath: ./STM32F103XX_FLASH.ld
+        storageLayout:
+          RAM:
+            - id: 1
+              isChecked: "1"
+              mem:
+                size: "0x5000"
+                startAddr: "0x20000000"
+              noInit: false
+              tag: IRAM
+          ROM:
+            - id: 1
+              isChecked: "1"
+              isStartup: true
+              mem:
+                size: "0x10000"
+                startAddr: "0x08000000"
+              tag: IROM
+        useCustomScatterFile: true
+    uploadConfigMap:
+      OpenOCD:
+        baseAddr: "0x08000000"
+        bin: ""
+        interface: stlink
+        target: stm32f1x
+    uploader: OpenOCD

@@ -1,0 +1,48 @@
+[2026-12-21 12:13:29]	link failed !, exit code: 1
+   at unify_builder.Program.Main(String[] args_)
+---
+c:/users/18738/.eide/tools/gcc_arm_v10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/bin/ld.exe: cannot open linker script file D:QianRuShiXiangGuanMBC_feilCO2-check-room1.DaimaCO2_Sensor_DisplaySTM32F103XX_FLASH.ld: No such file or directory
+collect2.exe: error: ld returned 1 exit status
+
+
+[2026-12-21 12:13:40]	[done]
+	build successfully !
+
+[2026-12-21 12:16:46]	[done]
+	build successfully !
+
+[2026-12-21 12:23:17]	[info] incremental build: 28 source files changed
+These source files will be recompiled
+---
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\App\Src\app.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\App\Src\scd40.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\App\Src\ssd1315.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\App\Src\temt6000.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_adc.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_adc_ex.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_cortex.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_dma.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_exti.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash_ex.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_gpio.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_gpio_ex.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_i2c.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_pwr.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc_ex.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Src\adc.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Src\gpio.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Src\i2c.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Src\main.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Src\stm32f1xx_hal_msp.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Src\stm32f1xx_it.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Src\syscalls.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Src\sysmem.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\Src\system_stm32f1xx.c': compiler options has been changed.
+'d:\QianRuShiXiangGuan\MBC_feil\CO2-check-room\1.Daima\CO2_Sensor_Display\startup_stm32f103xb.s': compiler options has been changed.
+
+[2026-12-21 12:23:20]	[done]
+	build successfully !
+

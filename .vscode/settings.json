@@ -1,0 +1,5 @@
+{
+    "C_Cpp.default.configurationProvider": "cl.eide",
+    "C_Cpp.errorSquiggles": "disabled",
+    "files.autoGuessEncoding": true
+}

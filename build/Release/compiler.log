@@ -1,0 +1,27 @@
+>>> info
+
+Compiler Full Name: arm-none-eabi-gcc.exe (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623
+Compiler Version: 14.3.1
+Builder Mode: Incremental
+The amount of C files: 27
+The amount of C++ files: 0
+The amount of Asm files: 1
+
+>>> prebuild
+
+
+
+>>> cc
+
+
+
+>>> ld
+
+C:/Users/18738/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: warning: ./build/Release/CO2_Sensor_Display.elf has a LOAD segment with RWX permissions
+Memory region         Used Size  Region Size  %age Used
+             RAM:        4424 B        20 KB     21.60%
+           FLASH:       13640 B        64 KB     20.81%
+
+
+>>> postbuild
+
